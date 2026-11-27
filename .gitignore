@@ -1,0 +1,6 @@
+BACK_END/node_modules/
+BACK_END/.env
+BACK_END/.env.*
+BACK_END/*credentials*.env
+*.log
+.DS_Store
